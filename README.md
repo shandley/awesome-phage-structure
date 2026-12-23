@@ -140,9 +140,10 @@ Curated databases of phage and viral structures.
   - 3D capsid reconstructions
   - Genome packaging visualizations
 
-- **[PhageScope](https://phagescope.deepomics.org/)** - Phage genome and structure browser `[2024]`
-  - Integrated structural predictions
-  - Taxonomic organization
+- **[PhageScope](https://phagescope.deepomics.org/)** - Bacteriophage genome, functional annotation, and 3D structure database `[2026]`
+  - Integrated 3D structural predictions and Mol* / Foldseek search
+  - Automated genome, functional, host, and taxonomic annotations
+  - Interactive visualizations and public REST API ([NAR 2024](https://doi.org/10.1093/nar/gkad979), [NAR 2026](https://doi.org/10.1093/nar/gkag1226))
 
 ### General Structural Resources
 
